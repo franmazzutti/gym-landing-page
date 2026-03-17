@@ -1,0 +1,292 @@
+<!doctype html>
+<html>
+  <head>
+    <title>My Gym</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Fuente (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Navegación: links a secciones por ancla (#id) -->
+    <nav>
+      <div class="nav-brand">EcoFit Gym</div>
+
+      <ul class="navbar">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <span class="nav-plant">🌿</span>
+    </nav>
+
+    <!-- Hero: título + CTA + stats + slider de imágenes -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="hero-tag">Eco Fitness Club</span>
+        <h1>Welcome to My Gym</h1>
+        <p>
+          Improve your body, improve your life. Discover the best gym to achieve
+          your fitness goals.
+        </p>
+        <a href="#contact" class="cta-button">Join Now</a>
+        <div class="hero-stats">
+          <div class="stat">
+            <h3>1200+</h3>
+            <p>Members</p>
+          </div>
+
+          <div class="stat">
+            <h3>15</h3>
+            <p>Expert Trainers</p>
+          </div>
+
+          <div class="stat">
+            <h3>24/7</h3>
+            <p>Open Gym</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-slider">
+        <!-- JS alterna la clase .active para “cambiar” la imagen -->
+        <img src="images/gym1.jpeg" alt="gym b&w" class="slider-img active" />
+        <img src="images/gym2.jpeg" alt="girl training" class="slider-img" />
+        <img src="images/gym3.jpeg" alt="gym things" class="slider-img" />
+        <img src="images/gym4.jpeg" alt="doctors" class="slider-img" />
+      </div>
+    </section>
+
+    <!-- Services: cards con botón que muestra/oculta más detalle -->
+    <section id="services" class="reveal">
+      <h2>Services</h2>
+
+      <p class="section-subtitle">
+        Discover our training and wellness services designed to help you feel
+        stronger, healthier and more balanced every day.
+      </p>
+
+      <div class="services-list">
+        <!-- CARD 1 -->
+        <div class="service-item">
+          <h3>Personalized Training</h3>
+
+          <p>
+            Get a workout plan tailored specifically for your needs and fitness
+            goals, guided by our experienced trainers.
+          </p>
+
+          <button class="details-button">Learn More</button>
+
+          <!-- Se expande cuando el item tiene .active (lo agrega JS) -->
+          <div class="service-details">
+            <p>
+              Our trainers analyze your goals, physical condition and lifestyle
+              to create a program designed specifically for your long-term
+              progress.
+            </p>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="service-item">
+          <h3>Group Classes</h3>
+
+          <p>
+            Join energetic group sessions such as HIIT, yoga, spinning and more,
+            led by certified instructors.
+          </p>
+
+          <button class="details-button">Learn More</button>
+
+          <!-- Se expande cuando el item tiene .active (lo agrega JS) -->
+          <div class="service-details">
+            <p>
+              Our group classes combine motivation, community and professional
+              coaching to help you stay consistent while improving strength,
+              endurance and overall fitness.
+            </p>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="service-item">
+          <h3>Sports Nutrition</h3>
+
+          <p>
+            Receive expert advice on nutrition to enhance your performance and
+            reach your health objectives.
+          </p>
+
+          <button class="details-button">Learn More</button>
+
+          <!-- Se expande cuando el item tiene .active (lo agrega JS) -->
+          <div class="service-details">
+            <p>
+              Our specialists help you develop sustainable nutrition habits that
+              support your training, recovery and long-term health.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing: planes/membresías -->
+    <section id="pricing" class="reveal">
+      <h2>Membership Plans</h2>
+
+      <p class="section-subtitle">
+        Choose the plan that fits your routine and start building a stronger,
+        healthier and more sustainable lifestyle.
+      </p>
+
+      <div class="pricing-list">
+        <div class="pricing-card">
+          <h3>Basic</h3>
+          <p class="price">$29<span>/month</span></p>
+          <ul>
+            <li>Gym access</li>
+            <li>Locker room</li>
+            <li>1 group class per week</li>
+          </ul>
+          <a href="#contact" class="pricing-button">Get Started</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <span class="plan-badge">Most Popular</span>
+          <h3>Pro</h3>
+          <p class="price">$49<span>/month</span></p>
+          <ul>
+            <li>Full gym access</li>
+            <li>Unlimited group classes</li>
+            <li>Nutrition guidance</li>
+          </ul>
+          <a href="#contact" class="pricing-button">Join Pro</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Premium</h3>
+          <p class="price">$79<span>/month</span></p>
+          <ul>
+            <li>Full gym access</li>
+            <li>Unlimited classes</li>
+            <li>Personal trainer support</li>
+          </ul>
+          <a href="#contact" class="pricing-button">Go Premium</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features: puntos fuertes/beneficios -->
+    <section id="features" class="reveal">
+      <h2>Train Better. Live Greener.</h2>
+
+      <p class="section-subtitle">
+        Our gym combines strength training, wellness and sustainability to help
+        you build a healthier lifestyle while respecting the planet.
+      </p>
+
+      <div class="features-grid">
+        <div class="feature feature-large">
+          <span class="feature-icon">🌱</span>
+          <h3>Sustainable Fitness</h3>
+          <p>
+            We promote eco-conscious training habits and a wellness environment
+            that supports both your health and the planet.
+          </p>
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon">💪</span>
+          <h3>Strength Training</h3>
+          <p>
+            Modern equipment and expert guidance to help you build real strength
+            and long-term performance.
+          </p>
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon">🧘</span>
+          <h3>Wellness & Balance</h3>
+          <p>
+            Classes designed to improve mobility, flexibility and mental focus.
+          </p>
+        </div>
+
+        <div class="feature feature-large">
+          <span class="feature-icon">♻️</span>
+          <h3>Eco Lifestyle</h3>
+          <p>
+            Our philosophy connects fitness with sustainability and a more
+            conscious way of living.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact: info + formulario (no envía a backend, es solo UI) -->
+    <section id="contact" class="reveal">
+      <h2>Contact Us</h2>
+
+      <p class="section-subtitle">
+        Ready to start your fitness journey in a healthier and more sustainable
+        way? Get in touch with us today.
+      </p>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Let’s Connect</h3>
+          <p>
+            We’re here to help you take the next step toward a stronger body, a
+            balanced lifestyle and a greener future.
+          </p>
+
+          <div class="contact-details">
+            <p><strong>Email:</strong> mygym@email.com</p>
+            <p><strong>Phone:</strong> +123 456 7890</p>
+            <p><strong>Address:</strong> 123 Main St</p>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="6" required></textarea>
+          <button type="submit" class="contact-button">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer: marca + links rápidos -->
+    <footer id="footer" class="reveal">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h3>EcoFit Gym</h3>
+          <p>
+            Strength, wellness and sustainability in one modern fitness space.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#pricing">Plans</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 EcoFit Gym. All rights reserved.</p>
+      </div>
+    </footer>
+    <!-- JS: slider del hero + toggle de "Learn More" -->
+    <script src="script.js"></script>
+  </body>
+</html>
